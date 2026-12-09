@@ -1,12 +1,12 @@
 # Atari-7800-Patcher
-Patch the Atari 7800+ to allow games off of usb.
-I created this firmware as flash carts are incredibly expensive. This console has retroarch built in and that is being used to emulate the carts. I just wanted to play 40yr old games on the console i paid for, nothing crazy. 
+Patch the Atari 7800+ to play games off a flash drive.
+This console has retroarch built in and that is being used to emulate the carts. What this does is it creates a menu to allow you to load backups from a flash drive and also load cartridges.
 
 Required: 
 A USB-C otg cable with power delivery, or y-cable for example
 Flash drive formatted to fat32
 Windows PC to flash the firmware
-Your own roms.
+Your own games.
 
 Features:
 Original carts work!
