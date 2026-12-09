@@ -14,7 +14,7 @@ Controllers work. Original joystick, original paddles, and CX78+ works!
 Boxart!
 
 To install:
-1. Download the official firmware installer 2.0.1.7 either from Atari age
+1. Download the official firmware installer 2.0.1.7 from Atari age
 2. Extract the .exe you downloaded.
 3. Install Python 3 (3.9 is available in the windows store.
 4. Copy the python script to the extracted folder.
