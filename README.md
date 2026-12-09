@@ -33,3 +33,4 @@ Directories can go up to 5 levels deep.
 For boxart the images need to be in the rom directory/images. .jpg and .png are supported. Needs to be the same name as the rom. So if you want box art for rom usb://2600/berzerk.a26, the berserk.jpg needs to go in usb://2600/images/. 
 Paddles work, but you have to press fire to establish player 1. 
 
+*Claude was used to help create this script. I tested over 30 different firmware revisions and settled on this one. 
